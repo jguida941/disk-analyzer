@@ -1,4 +1,4 @@
-"""GUI for the du+ disk analyzer."""
+"""GUI for the Disk Analyzer application."""
 from datetime import datetime
 import sys
 from PyQt6.QtCore import QThread, pyqtSignal
@@ -42,11 +42,11 @@ class ScanWorker(QThread):
 
 
 class MainWindow(QMainWindow):
-    """Main window for the du+ GUI application."""
+    """Main window for the Disk Analyzer GUI application."""
 
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("du+ Disk Analyzer")
+        self.setWindowTitle("Disk Analyzer")
         self.setMinimumSize(800, 600)
 
         self._setup_ui()

@@ -1,4 +1,4 @@
-"""Theme stylesheet for the du+ GUI."""
+"""Theme stylesheet for the Disk Analyzer GUI."""
 
 STYLESHEET = """
 /* ═══════════════════════════════════════════════════════════════════════

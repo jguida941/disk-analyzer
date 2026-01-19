@@ -1,5 +1,5 @@
 #!/bin/bash
-# du+ Launcher Script for macOS
+# Disk Analyzer Launcher Script for macOS
 # Creates a virtual environment, installs dependencies, and launches the GUI
 
 set -e
@@ -9,7 +9,7 @@ SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
 VENV_DIR="$PROJECT_DIR/.venv"
 
-echo "du+ Disk Analyzer"
+echo "Disk Analyzer"
 echo "================="
 
 # Check if Python 3 is installed
@@ -40,6 +40,6 @@ else
 fi
 
 # Launch the GUI
-echo "Launching du+..."
+echo "Launching Disk Analyzer..."
 cd "$PROJECT_DIR/src"
 python gui.py

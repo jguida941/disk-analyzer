@@ -1,8 +1,8 @@
 @echo off
-REM du+ Launcher Script for Windows
+REM Disk Analyzer Launcher Script for Windows
 REM Creates a virtual environment, installs dependencies, and launches the GUI
 
-echo du+ Disk Analyzer
+echo Disk Analyzer
 echo =================
 
 REM Get the directory where this script is located
@@ -40,6 +40,6 @@ if errorlevel 1 (
 )
 
 REM Launch the GUI
-echo Launching du+...
+echo Launching Disk Analyzer...
 cd "%PROJECT_DIR%\src"
 python gui.py

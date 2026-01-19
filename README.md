@@ -1,8 +1,6 @@
-# du+
+# Disk Analyzer
 
 A modern disk usage analyzer for the command line and desktop.
-
-The name "du+" references the classic Unix `du` (disk usage) command, enhanced with additional analysis features and a graphical interface.
 
 ## Features
 
@@ -106,7 +104,7 @@ Suspicious growth files:
 ## Project Structure
 
 ```
-du+/
+disk-analyzer/
 ├── src/
 │   ├── __init__.py   # Package init
 │   ├── main.py       # CLI entry point - parses arguments
